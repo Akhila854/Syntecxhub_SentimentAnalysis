@@ -1,0 +1,12 @@
+Input     : This movie was absolutely fantastic, loved every minute!
+Sentiment : POSITIVE
+Confidence: 87.8%
+----------------------------------------
+Input     : Terrible acting, boring plot, complete waste of time.
+Sentiment : NEGATIVE
+Confidence: 100.0%
+----------------------------------------
+Input     : Not bad at all, actually enjoyed it more than expected.
+Sentiment : NEGATIVE
+Confidence: 55.9%
+----------------------------------------
